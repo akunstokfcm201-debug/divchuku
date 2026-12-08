@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "app/api/rooms/route.js": { "maxDuration": 60, "memory": 1769 }
+  }
+}
